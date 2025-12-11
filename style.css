@@ -1,0 +1,164 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f7f7;
+}
+
+
+
+
+
+.header {
+    height: 260px;
+    background: url("img/background-header.png") center/cover no-repeat;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    position: relative;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    gap: 15px;
+}
+
+
+.tuade {
+    text-align: center;
+}
+
+.tuade h1 {
+    margin: 0;
+    font-size: 50px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.tuade p {
+    margin: 0;
+    margin-top: 5px;
+}
+
+
+.search-bar input {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    width: 200px;
+}
+
+.search-bar button {
+    padding: 8px 15px;
+    border-radius: 12px;
+    border: none;
+    background: #ccc;
+    cursor: pointer;
+}
+
+
+
+
+
+.menu {
+    display: flex;
+    justify-content: center;
+    background: #524b5f;
+    padding: 12px 0;
+}
+.menu a:hover,
+.dropbtn:hover {
+    background: #6d6780;
+}
+
+.menu a {
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: block; 
+}
+
+
+.drop {
+    position: relative;
+}
+
+.dropbtn {
+    padding: 10px 20px;
+}
+
+
+.sub {
+    display: none;
+    position: absolute;
+    top: 100%;               
+    left: 0;
+    background: #3a3443;
+    min-width: 180px;
+}
+
+.sub a {
+    padding: 10px 15px;
+    display: block;
+}
+
+/* Hover */
+.drop:hover .sub {
+    display: block;
+}
+
+
+
+
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+
+.content-row {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin: 40px 0;
+     align-items: center;
+}
+
+
+.content-box {
+    position: relative;
+    width: fit-content;
+}
+
+.content-box img {
+    width: 260px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.tua {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+
+
+
+
+
+.footer {
+    background: #d3d3d3;
+    padding: 20px 0;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 40px;
+}
